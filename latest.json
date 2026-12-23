@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "tag": "v0.0.1-preview.1",
+  "versionCode": 11,
+  "versionName": "0.0.1-preview.1",
+  "minSdk": 23,
+  "publishedAt": "2026-12-23T14:16:34Z",
+  "notes": "RustTV Lite v0.0.1-preview.1 — Pure Rust + Custom GLES 2.0 Android 6+ TV launcher preview with built-in OTA updater.",
+  "artifacts": {
+    "guard-arm64-v8a": {
+      "filename": "RustTV-Lite-0.0.1-preview.1-guard-arm64-v8a.apk",
+      "size": 1033743,
+      "sha256": "dbb7ab0b0c2bfe8683cb26cf496bbc0348f48d3fb4eea494dcffc47a38c6d304",
+      "url": "https://github.com/latiao-22-11-13/RustTV-Lite-Releases/releases/download/v0.0.1-preview.1/RustTV-Lite-0.0.1-preview.1-guard-arm64-v8a.apk",
+      "mirrors": [
+        "https://ghfast.top/https://github.com/latiao-22-11-13/RustTV-Lite-Releases/releases/download/v0.0.1-preview.1/RustTV-Lite-0.0.1-preview.1-guard-arm64-v8a.apk"
+      ]
+    },
+    "guard-armeabi-v7a": {
+      "filename": "RustTV-Lite-0.0.1-preview.1-guard-armeabi-v7a.apk",
+      "size": 735260,
+      "sha256": "09c10fcbb2fb7e4d4dfe31c7ef742797b0805dda0e324ae56c65338f25b4f05d",
+      "url": "https://github.com/latiao-22-11-13/RustTV-Lite-Releases/releases/download/v0.0.1-preview.1/RustTV-Lite-0.0.1-preview.1-guard-armeabi-v7a.apk",
+      "mirrors": [
+        "https://ghfast.top/https://github.com/latiao-22-11-13/RustTV-Lite-Releases/releases/download/v0.0.1-preview.1/RustTV-Lite-0.0.1-preview.1-guard-armeabi-v7a.apk"
+      ]
+    },
+    "standard-arm64-v8a": {
+      "filename": "RustTV-Lite-0.0.1-preview.1-standard-arm64-v8a.apk",
+      "size": 1033815,
+      "sha256": "eae65ec4d54d5cf8778ab298686a9102be17b8acc41c5dfd15dc71871b58d0c9",
+      "url": "https://github.com/latiao-22-11-13/RustTV-Lite-Releases/releases/download/v0.0.1-preview.1/RustTV-Lite-0.0.1-preview.1-standard-arm64-v8a.apk",
+      "mirrors": [
+        "https://ghfast.top/https://github.com/latiao-22-11-13/RustTV-Lite-Releases/releases/download/v0.0.1-preview.1/RustTV-Lite-0.0.1-preview.1-standard-arm64-v8a.apk"
+      ]
+    },
+    "standard-armeabi-v7a": {
+      "filename": "RustTV-Lite-0.0.1-preview.1-standard-armeabi-v7a.apk",
+      "size": 735326,
+      "sha256": "1052dfc96b087be253ea504183ce921d7465fe69dbcd10b66dfe778811af3b55",
+      "url": "https://github.com/latiao-22-11-13/RustTV-Lite-Releases/releases/download/v0.0.1-preview.1/RustTV-Lite-0.0.1-preview.1-standard-armeabi-v7a.apk",
+      "mirrors": [
+        "https://ghfast.top/https://github.com/latiao-22-11-13/RustTV-Lite-Releases/releases/download/v0.0.1-preview.1/RustTV-Lite-0.0.1-preview.1-standard-armeabi-v7a.apk"
+      ]
+    }
+  }
+}
